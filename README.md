@@ -1,6 +1,8 @@
 # BTP1 - Scan chain reordering for Power minimisation
 
-Why test power is higher
+Why test power is higher ?
+- Test
+- 
 • Test efficiency correlates with toggle rate.
 • In test mode, switching activity of all nodes is often several times higher than during normal operation.
 • DFT circuitry designed to reduce test complexity is often idle during normal operation, but might be intensively used in test mode.
