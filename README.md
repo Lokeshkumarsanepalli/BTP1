@@ -6,10 +6,9 @@ Why test power is higher ?
 - DFT circuitry designed to reduce test complexity is often idle during normal operation, but might be intensively used in test mode.
 
 A good amount of power is consumed when test patterns and responses are shifted through the scan chain
-• Ripples cause lot of transitions in the circuit inputs which in turn creates transitions in the circuit gates
-• Two solutions:– Scan flip-flop ordering (this project)
-                - Test vector ordering (future)
-
+* Ripples cause lot of transitions in the circuit inputs which in turn creates transitions in the circuit gates
+* Two solutions: 1. Scan flip-flop ordering (this project)
+                 2. Test vector ordering (future)
 
 
 
