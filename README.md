@@ -10,6 +10,9 @@ A good amount of power is consumed when test patterns and responses are shifted 
 * Two solutions: 1. Scan flip-flop ordering (this project)
                  2. Test vector ordering (future)
 
+  <img width="2194" height="1292" alt="image" src="https://github.com/user-attachments/assets/ee660a18-1cb7-4502-9cf7-426fafd6754d" />
+
+
 
 
 
